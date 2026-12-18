@@ -42,7 +42,9 @@ nav .scroll a span{color:var(--red)}
 
 .hero{position:relative;background:#000;padding-block:0 clamp(28px,6vh,64px);color:#fff}
 .frame{position:relative;height:min(78vh,760px);min-height:460px;overflow:hidden;background:#0b1410}
-.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 6%}
+.frame img{position:absolute;top:0;right:0;height:100%;width:auto;aspect-ratio:1/1;max-width:none;object-fit:cover}
+@media(max-width:700px){.frame img{right:50%;margin-right:-50vh}.frame .base{-webkit-mask-image:none}}
+.frame .base{-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%);mask-image:linear-gradient(90deg,transparent,#000 22%)}
 .frame .base{filter:saturate(1.35) contrast(1.12) brightness(.82)}
 .frame .ghost{opacity:.38;filter:blur(6px) saturate(1.6);transform:translateX(26px) scale(1.02);mix-blend-mode:screen}
 .frame .tint{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,30,22,.94) 0%,rgba(5,30,22,.6) 36%,rgba(10,60,40,.12) 62%,rgba(180,10,30,.38) 100%)}
